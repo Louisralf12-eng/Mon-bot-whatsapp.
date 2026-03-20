@@ -1,0 +1,1 @@
+{\n  "name": "whatsapp-bot",\n  "version": "1.0.0",\n  "description": "A WhatsApp bot project.",\n  "main": "index.js",\n  "scripts": {\n    "start": "node index.js"\n  },\n  "dependencies": {\n    "express": "^4.17.1",\n    "axios": "^0.24.0",\n    "dotenv": "^10.0.0"\n  }\n}
